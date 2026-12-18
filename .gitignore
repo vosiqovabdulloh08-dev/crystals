@@ -1,0 +1,17 @@
+# Unity makes these again
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+*.csproj
+*.sln
+*.slnx
+# Blender files are made again by the scripts in Blender/
+*.blend
+*.blend1
+__pycache__/
+# Videos about the game
+/Video/
+.env
